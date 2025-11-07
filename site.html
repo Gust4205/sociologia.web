@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Glossário Sociológico Interativo - A até D</title>
+
+
+ <style>
+     body {
+         font-family: 'Segoe UI', Arial, sans-serif;
+         background-color: #f4f6fb;
+         color: #333;
+         margin: 0;
+         padding: 0;
+     }
+
+
+     header {
+         background-color: #2c3e50;
+         color: white;
+         text-align: center;
+         padding: 20px;
+     }
+
+
+     h1 {
+         margin: 0;
+     }
+
+
+     main {
+         max-width: 800px;
+         margin: 30px auto;
+         background-color: white;
+         padding: 30px;
+         border-radius: 10px;
+         box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+     }
+
+
+     .menu-letras {
+         display: flex;
+         justify-content: center;
+         flex-wrap: wrap;
+         gap: 10px;
+         margin-bottom: 25px;
+     }
+
+
+     .menu-letras button {
+         background-color: #4CAF50;
+         color: white;
+         border: none;
+         padding: 12px 18px;
+         font-size: 16px;
+         border-radius: 5px;
+         cursor: pointer;
+         transition: 0.3s;
+     }
+
+
+     .menu-letras button:hover {
+         background-color: #45a049;
+     }
+
+
+     .conteudo {
+         background-color: #e8f5e9;
+         border-left: 5px solid #4CAF50;
+         padding: 20px;
+         border-radius: 5px;
+         min-height: 120px;
+         font-size: 18px;
+         line-height: 1.6;
+     }
+
+
+     .meme {
+         margin-top: 15px;
+         text-align: center;
+     }
+
+
+     .meme img {
+         max-width: 100%;
+         border-radius: 8px;
+         box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+     }
+
+
+     footer {
+         text-align: center;
+         padding: 15px;
+         background-color: #2c3e50;
+         color: white;
+         font-size: 14px;
+     }
+ </style>
+</head>
+<body>
+
+
+ <header>
+    <img src="capa123.png" alt="Capa de Sociologia" style="width:100%; max-height:320px; object-fit:cover; border-bottom:5px solid #2c3e50;">
+    <h1>Glossário Sociológico Interativo</h1>
+    <p>Conceitos: Estratificação Social, Violência Simbólica e Indústria Cultural</p>
+</header>
+
+    
+ </header>
+
+
+ <main>
+     <div class="menu-letras">
+         <button onclick="mostrarTexto('A')">A</button>
+         <button onclick="mostrarTexto('B')">B</button>
+         <button onclick="mostrarTexto('C')">C</button>
+         <button onclick="mostrarTexto('D')">D</button>
+     </div>
+
+
+     <div id="conteudo" class="conteudo">
+         Clique em uma letra para ver o significado.
+     </div>
+ </main>
+
+
+ <h2 style="text-align: center;"> Agora que você sabe os Conceitos básicos da Sociologia, responda o nosso quiz <a href="quiz.html">aqui!</a> </h2>
+  <footer>
+     Desenvolvido por L.Gustavo, Sofia, Julia T & L. Otavio — Projeto de Sociologia | © 2025
+ </footer>
+
+
+ <script>
+     function mostrarTexto(letra) {
+         let texto = "";
+         let imagem = "";
+
+
+         switch (letra) {
+             case "A":
+                 texto = "<strong>A – Ascensão Social:</strong> A ascensão social é a capacidade de um indivíduo ou grupo melhorar sua posição na hierarquia social. Está relacionada à <em>estratificação social</em>, e pode ocorrer através da <em>educação, trabalho, renda ou status</em>.";
+                 imagem = "<div class='meme'><img src='https://i.imgflip.com/4t0m5.jpg' alt='Meme de ascensão social'><p><em>“Subindo na vida como um chefe 😎”</em></p></div>";
+                 break;
+
+
+             case "B":
+                 texto = "<strong>B – Bens Culturais:</strong> Os bens culturais são produtos simbólicos, como filmes, músicas e livros, que circulam na sociedade. Na <em>indústria cultural</em>, esses bens são produzidos em massa para gerar lucro e moldar comportamentos.";
+                 imagem = "<div class='meme'><img src='https://i.imgflip.com/6w1x1e.jpg' alt='Meme da indústria cultural'><p><em>“Quando todo mundo ouve a mesma música do TikTok 🎶”</em></p></div>";
+                 break;
+
+
+             case "C":
+                 texto = "<strong>C – Classes Sociais:</strong> As classes sociais são grupos formados pela posição econômica e acesso a recursos. São parte da <em>estratificação social</em>, com diferentes níveis de renda, poder e prestígio.";
+                 imagem = "<div class='meme'><img src='https://i.imgflip.com/30zz5g.jpg' alt='Meme de classes sociais'><p><em>“Classe alta vendo o preço do pão: 'quanto custa mesmo?' 💸”</em></p></div>";
+                 break;
+
+
+             case "D":
+                 texto = "<strong>D – Dominação Simbólica:</strong> Conceito de <em>Pierre Bourdieu</em>, refere-se a uma forma de poder invisível, em que os dominados aceitam como naturais os valores e normas impostos pelos dominantes. Está ligada à <em>violência simbólica</em>.";
+                 imagem = "<div class='meme'><img src='https://i.imgflip.com/1otk96.jpg' alt='Meme de dominação simbólica'><p><em>“Quando você acha que escolheu, mas já estava escolhido 👀”</em></p></div>";
+                 break;
+
+
+             default:
+                 texto = "Selecione uma letra válida.";
+                 imagem = "";
+         }
+
+
+         document.getElementById('conteudo').innerHTML = texto + imagem;
+     }
+ </script>
+
+
+</body>
+</html>
+
+

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Quiz Sociológico</title>
+   <style>
+       body {
+           font-family: Arial, sans-serif;
+           background-color: #f4f4f9;
+           color: #333;
+           margin: 0;
+           padding: 20px;
+       }
+       h1 {
+           text-align: center;
+           color: #4CAF50;
+       }
+       .quiz-container {
+           max-width: 600px;
+           margin: 0 auto;
+           background-color: #fff;
+           padding: 20px;
+           border-radius: 8px;
+           box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+       }
+       .question {
+           font-size: 18px;
+           margin-bottom: 10px;
+       }
+       .options {
+           list-style-type: none;
+           padding: 0;
+       }
+       .options li {
+           margin-bottom: 8px;
+       }
+       .btn-submit {
+           background-color: #4CAF50;
+           color: white;
+           padding: 10px 20px;
+           border: none;
+           border-radius: 5px;
+           cursor: pointer;
+           width: 100%;
+       }
+       .btn-submit:hover {
+           background-color: #45a049;
+       }
+       .result {
+           margin-top: 20px;
+           text-align: center;
+           font-size: 18px;
+           font-weight: bold;
+           color: #4CAF50;
+       }
+   </style>
+</head>
+<body>
+
+
+   <h1>Quiz Sociológico</h1>
+
+
+   <div class="quiz-container">
+       <form id="quiz-form">
+           <!-- Pergunta 1 -->
+           <div class="question">
+               <p>1. O que é ascensão social?</p>
+               <ul class="options">
+                   <li><input type="radio" name="q1" value="A"> A) O processo de melhorar o status social de um grupo.</li>
+                   <li><input type="radio" name="q1" value="B"> B) A capacidade de um indivíduo subir na hierarquia social, alcançando uma posição superior.</li>
+                   <li><input type="radio" name="q1" value="C"> C) A mudança de hábitos culturais em uma sociedade.</li>
+                   <li><input type="radio" name="q1" value="D"> D) O aumento de bens materiais em uma sociedade.</li>
+               </ul>
+           </div>
+
+
+           <!-- Pergunta 2 -->
+           <div class="question">
+               <p>2. Bens culturais incluem:</p>
+               <ul class="options">
+                   <li><input type="radio" name="q2" value="A"> A) Dinheiro e imóveis.</li>
+                   <li><input type="radio" name="q2" value="B"> B) Conhecimentos, habilidades e comportamentos que ajudam a obter status social.</li>
+                   <li><input type="radio" name="q2" value="C"> C) Somente objetos de luxo e riqueza material.</li>
+                   <li><input type="radio" name="q2" value="D"> D) Apenas itens comprados com dinheiro.</li>
+               </ul>
+           </div>
+
+
+           <!-- Pergunta 3 -->
+           <div class="question">
+               <p>3. O conceito de "estratificação social" refere-se a:</p>
+               <ul class="options">
+                   <li><input type="radio" name="q3" value="A"> A) A divisão de uma sociedade em diferentes camadas, baseada em fatores como classe social, poder e prestígio.</li>
+                   <li><input type="radio" name="q3" value="B"> B) O processo de aquisição de bens materiais.</li>
+                   <li><input type="radio" name="q3" value="C"> C) A luta entre diferentes etnias e culturas dentro de uma sociedade.</li>
+                   <li><input type="radio" name="q3" value="D"> D) O comportamento de uma classe média em relação às outras classes sociais.</li>
+               </ul>
+           </div>
+
+
+           <!-- Pergunta 4 -->
+           <div class="question">
+               <p>4. A dominação simbólica pode ser entendida como:</p>
+               <ul class="options">
+                   <li><input type="radio" name="q4" value="A"> A) A imposição de uma ideologia dominante que influencia as percepções e atitudes das pessoas.</li>
+                   <li><input type="radio" name="q4" value="B"> B) O controle físico de um grupo sobre outro.</li>
+                   <li><input type="radio" name="q4" value="C"> C) A classe mais rica utilizando a força para dominar os mais pobres.</li>
+                   <li><input type="radio" name="q4" value="D"> D) A divisão de uma sociedade em castas rígidas.</li>
+               </ul>
+           </div>
+
+
+           <!-- Pergunta 5 -->
+           <div class="question">
+               <p>5. Quais são os fatores que mais influenciam a estratificação social?</p>
+               <ul class="options">
+                   <li><input type="radio" name="q5" value="A"> A) Gênero, idade e cor da pele.</li>
+                   <li><input type="radio" name="q5" value="B"> B) Educação, ocupação e renda.</li>
+                   <li><input type="radio" name="q5" value="C"> C) Religião, interesses pessoais e hobbies.</li>
+                   <li><input type="radio" name="q5" value="D"> D) Nenhuma dessas alternativas.</li>
+               </ul>
+           </div>
+
+
+           <button type="button" class="btn-submit" onclick="checkAnswers()">Enviar Respostas</button>
+       </form>
+
+
+       <div id="result" class="result"></div>
+   </div>
+
+
+   <script>
+       function checkAnswers() {
+           const answers = {
+               q1: "B",
+               q2: "B",
+               q3: "A",
+               q4: "A",
+               q5: "B"
+           };
+
+
+           let score = 0;
+           const form = document.getElementById('quiz-form');
+           const resultDiv = document.getElementById('result');
+           const formElements = form.elements;
+
+
+           for (let question in answers) {
+               const selectedOption = formElements[question].value;
+               if (selectedOption === answers[question]) {
+                   score++;
+               }
+           }
+
+
+           resultDiv.textContent = `Você acertou ${score} de 5 perguntas.`;
+       }
+   </script>
+
+
+</body>
+</html>
+
+
+ 
